@@ -9,7 +9,7 @@
             <div class="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/60 bg-white/70 shadow-lg" aria-hidden="true">
                 <img src="{{ asset('favicon.ico') }}?v=2" alt="" class="h-10 w-10 object-contain">
             </div>
-            <p class="mt-8 text-xs font-bold uppercase tracking-[.24em] text-ink-600">Sambalado · Sistem Outlet</p>
+            <p class="mt-8 text-xs font-bold uppercase tracking-[.24em] text-ink-600">Geprek Irfan Sambalado · Sistem Outlet</p>
             <h1 class="mt-3 max-w-md text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">Sajian hangat, operasional yang tertata.</h1>
             <p class="mt-4 max-w-md text-sm leading-7 text-ink-600 sm:text-base">Sistem pencatatan pesanan, stok, dan kas outlet.</p>
         </div>
