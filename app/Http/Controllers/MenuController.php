@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Menu;
+use App\Models\OrderItem;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 
@@ -56,6 +57,24 @@ class MenuController extends Controller
         }
 
         return back()->with('success', "Menu {$menu->nama} diperbarui.");
+    }
+
+    public function destroy(Menu $menu)
+    {
+        if (OrderItem::where('menu_id', $menu->id)->exists()) {
+            return back()->with('error', "Menu {$menu->nama} tidak dapat dihapus karena sudah digunakan pada pesanan.");
+        }
+
+        $nama = $menu->nama;
+        $gambar = $menu->gambar;
+
+        $menu->delete();
+
+        if ($gambar) {
+            Storage::disk('public')->delete($gambar);
+        }
+
+        return back()->with('success', "Menu {$nama} dihapus.");
     }
 
     private function validated(Request $request): array

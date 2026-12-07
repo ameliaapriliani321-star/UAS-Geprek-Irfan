@@ -67,6 +67,11 @@
                             <form id="menu-{{ $m->id }}" method="POST" action="{{ route('menus.update', $m) }}" enctype="multipart/form-data">@csrf @method('PUT')
                                 <button class="app-button app-button-secondary min-h-10 px-3 text-sm text-ink-600" type="submit">Simpan</button>
                             </form>
+                            <form method="POST" action="{{ route('menus.destroy', $m) }}" onsubmit="return confirm('Hapus menu {{ addslashes($m->nama) }}?')">
+                                @csrf
+                                @method('DELETE')
+                                <button class="app-button min-h-10 px-3 text-sm text-danger-700 hover:bg-danger-50" type="submit">Hapus</button>
+                            </form>
                         </div>
                     </td>
                 </tr>

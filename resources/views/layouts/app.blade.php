@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#C62828">
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=2">
+    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=2">
     <title>@yield('title', 'Beranda') - Geprek Irfan Sambalado</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -93,7 +95,9 @@
         <div class="mx-auto max-w-7xl px-4 sm:px-6">
             <div class="flex min-h-[72px] items-center justify-between gap-4">
                 <a href="{{ count($navigation) ? route($navigation[0]['route']) : '#' }}" class="flex min-w-0 items-center gap-3" aria-label="Geprek Irfan Sambalado">
-                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-2xl" aria-hidden="true">🌶️</span>
+                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/15" aria-hidden="true">
+                        <img src="{{ asset('favicon.ico') }}?v=2" alt="" class="h-8 w-8 object-contain">
+                    </span>
                     <span class="min-w-0">
                         <span class="block truncate text-sm font-extrabold tracking-tight sm:text-base">Geprek Irfan</span>
                         <span class="block text-xs text-white/85">Sambalado</span>

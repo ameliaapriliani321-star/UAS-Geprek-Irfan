@@ -51,5 +51,6 @@ Route::middleware('auth')->group(function () {
         Route::get('/menu', [MenuController::class, 'index'])->name('menus.index');
         Route::post('/menu', [MenuController::class, 'store'])->name('menus.store');
         Route::put('/menu/{menu}', [MenuController::class, 'update'])->name('menus.update');
+        Route::delete('/menu/{menu}', [MenuController::class, 'destroy'])->name('menus.destroy');
     });
 });

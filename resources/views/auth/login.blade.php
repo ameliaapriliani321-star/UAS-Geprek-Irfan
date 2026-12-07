@@ -6,7 +6,9 @@
         <div class="absolute -right-20 -top-20 h-64 w-64 rounded-full border-[34px] border-ink-900/10"></div>
         <div class="absolute -bottom-28 -left-20 h-72 w-72 rounded-full bg-white/40 blur-2xl"></div>
         <div class="relative">
-            <div class="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/60 bg-white/70 text-3xl shadow-lg" aria-hidden="true">🌶️</div>
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/60 bg-white/70 shadow-lg" aria-hidden="true">
+                <img src="{{ asset('favicon.ico') }}?v=2" alt="" class="h-10 w-10 object-contain">
+            </div>
             <p class="mt-8 text-xs font-bold uppercase tracking-[.24em] text-ink-600">Sambalado · Sistem Outlet</p>
             <h1 class="mt-3 max-w-md text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">Sajian hangat, operasional yang tertata.</h1>
             <p class="mt-4 max-w-md text-sm leading-7 text-ink-600 sm:text-base">Sistem pencatatan pesanan, stok, dan kas outlet.</p>
